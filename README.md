@@ -9,12 +9,11 @@ The program has features like:
 -Clearing the list of tasks you have due
 -Using a JSON file or SQLite to store data locally (this project was mainly for me to learn how to use these two local storage options)
 
-If you want to use it: close it and install it, and run the application normally
+If you want to use it: clone it and install it, and run the application normally
 There will be 2 versions: one that stores data via a JSON file and one via SQLite.
-You will then be presented with a task menu, and you type in your options in the terminal accordingly.
-The reminders will show when you run the script again.
+After running the script, you will be presented with a task menu, and you type in your options in the terminal accordingly.
 
-Or, if you want to auto-run the script when you start your pc, you can follow these tutorials (hopefully they work):
+If you want to auto-run the script when you start your PC, you can follow these tutorials (hopefully they work):
 https://www.youtube.com/watch?v=ic4lUiDTbVI
 https://www.youtube.com/watch?v=4n2fC97MNac
 
